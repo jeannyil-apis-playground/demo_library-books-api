@@ -1,6 +1,6 @@
 # books-api-v2
 
-This project leverages [**Red Hat build of Quarkus 3.33.x**](https://docs.redhat.com/en/documentation/red_hat_build_of_quarkus/3.33), the Supersonic Subatomic Java Framework. More specifically, the project is implemented using [**Red Hat build of Apache Camel v4.18.x for Quarkus**](https://docs.redhat.com/en/documentation/red_hat_build_of_apache_camel/4.18#Red%20Hat%20build%20of%20Apache%20Camel%20for%20Quarkus).
+This project leverages [**Red Hat build of Quarkus 3.40.x**](https://docs.redhat.com/en/documentation/red_hat_build_of_quarkus/3.40), the Supersonic Subatomic Java Framework. More specifically, the project is implemented using [**Red Hat build of Apache Camel v4.22.x for Quarkus**](https://docs.redhat.com/en/documentation/red_hat_build_of_apache_camel/4.22#Red%20Hat%20build%20of%20Apache%20Camel%20for%20Quarkus).
 
 This project implements a simple REST API that manages books. The following endpoints are exposed:
 - `/api/v2/books` : 
