@@ -13,8 +13,8 @@ This project implements a simple REST API that manages books. The following endp
 
 ## Prerequisites
 
-- Apache Maven 3.9.9
-- JDK 21 installed with `JAVA_HOME` configured appropriately
+- Apache Maven 3.9.9+
+- JDK 25 installed with `JAVA_HOME` configured appropriately
 - A running [_Red Hat OpenShift 4_](https://access.redhat.com/documentation/en-us/openshift_container_platform) cluster
 - **OPTIONAL**: [**Jaeger**](https://www.jaegertracing.io/), a distributed tracing system for observability ([_open tracing_](https://opentracing.io/)).  :bulb: A simple way of starting a Jaeger tracing server is with `docker` or `podman`:
     1. Start the Jaeger tracing server:
